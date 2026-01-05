@@ -75,3 +75,15 @@ Jans Auth Server->Admin UI (Browser):
 Admin UI (Browser)->>Admin UI Backend: /logout
 Admin UI Backend->>Admin UI Backend: remove the session cookie setting the age of the cookie to `0`.
 Admin UI Backend->>Admin UI (Browser):
+
+CREATE TABLE IF NOT EXISTS "adminUISession" (
+    doc_id VARCHAR(64),
+    "objectClass" VARCHAR(48),
+    "inum" VARCHAR(64),
+    dn VARCHAR(256),
+    sid VARCHAR(256),
+    jansUjwt text,
+    creationDate timestamp,
+    exp timestamp
+
+);
