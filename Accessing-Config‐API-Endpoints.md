@@ -63,7 +63,7 @@ actor User
 1. On logout the Admin UI Frontend will call /end-session endpoint to invalidate the IdP session and session tokens and local session cookies from browser.
 2. The Admin UI Backend session cookie will be remove by setting the age of the cookie to `0`.
 
-  
+```mermaid  
 sequenceDiagram
 title Logout
 autonumber
@@ -75,6 +75,7 @@ Jans Auth Server->Admin UI (Browser):
 Admin UI (Browser)->>Admin UI Backend: /logout
 Admin UI Backend->>Admin UI Backend: remove the session cookie setting the age of the cookie to `0`.
 Admin UI Backend->>Admin UI (Browser):
+```
 
 CREATE TABLE IF NOT EXISTS "adminUISession" (
     doc_id VARCHAR(64),
