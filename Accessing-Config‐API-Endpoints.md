@@ -83,8 +83,8 @@ CREATE TABLE IF NOT EXISTS "adminUISession" (
     "inum" VARCHAR(64),
     dn VARCHAR(256),
     sid VARCHAR(256),
-    jansUjwt text,
-    creationDate timestamp,
+    "jansUjwt" text,
+    "jansUsrDN" VARCHAR(256),
+    "creationDate" timestamp,
     exp timestamp
-
 );
